@@ -1,0 +1,1 @@
+Optional offline sprites: copy the numbered .webp files from https://github.com/DemiAutomatic/fivem-blip-images/tree/main/blips into this directory. Otherwise the NUI requests the public raw GitHub images by ID. No generic replacement icons.
