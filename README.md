@@ -1,3 +1,6 @@
+<img width="1919" height="1051" alt="image" src="https://github.com/user-attachments/assets/eaa22193-f200-4e43-bebf-17f0c262bbc1" />
+
+<img width="1919" height="1057" alt="image" src="https://github.com/user-attachments/assets/117a1e77-360b-46ba-b733-253e0af25b36" />
 # rd_3dmap 1.12
 Full replacement of the normal pause map: ESC opens the aerial map directly, ESC/EXIT returns to gameplay. No native pause tabs in this mode. Vehicle and on-foot access use the same camera. Native waypoint plus GPS multi-route configured for both walking and driving; may conflict with other resources owning GPS multi-route. No teleport/freeze of the player or vehicle; a moving vehicle can coast while controls are disabled, so stop before using the map. Static blips use custom icons, not exact native assets. Real route rendering depends on the native route being available. No changes to tuff-hud. Local entity hiding is not an anti-cheat guarantee. Test in FiveM before production.
 Install: replace rd_3dmap folder, ensure rd_3dmap. Stop the resource to restore native pause controls.
